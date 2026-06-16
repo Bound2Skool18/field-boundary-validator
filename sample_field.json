@@ -1,0 +1,19 @@
+{
+  "type": "Feature",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-93.65, 42.03],
+        [-93.64, 42.03],
+        [-93.64, 42.02],
+        [-93.65, 42.02],
+        [-93.65, 42.03]
+      ]
+    ]
+  },
+  "properties": {
+    "field_name": "North Iowa Test Field",
+    "farmer": "Test User"
+  }
+}
